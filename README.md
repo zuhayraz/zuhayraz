@@ -51,4 +51,4 @@
 
 ### 📫 Get in touch
 
-Best way to reach me is by [email](mailto:zuhayraz98@gmail.com) or [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN/). Happy to talk about dashboards, KPI design, or data roles.
+Best way to reach me is by [email](mailto:zuhayraz98@gmail.com) or [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN/). Happy to talk about data roles, dashboards, drive institutional data culture and more.
