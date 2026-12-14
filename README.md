@@ -3,8 +3,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:zuhayraz98@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Personal Email"/></a>
-  <a href="mailto:zuhayrarif@utm.my"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Work Email"/></a>
+  <a href="mailto:zuhayraz98@gmail.com"><img src="https://img.shields.io/badge/Personal_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Personal Email"/></a>
+  <a href="mailto:zuhayrarif@utm.my"><img src="https://img.shields.io/badge/Work_Email_(UTM)-800000?style=for-the-badge&logo=maildotru&logoColor=white" alt="Work Email"/></a>
 </p>
 
 ---
