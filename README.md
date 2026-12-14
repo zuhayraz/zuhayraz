@@ -22,7 +22,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **ASCENDInsight** *(institutional, not public)* | University-wide performance platform tracking 165 KPIs across 38 business units for senior leadership | Power BI · DAX |
+| **ASCENDInsight** *(institutional, not public)* | University-wide performance platform for senior leadership to enhance data-driven decision making | Power BI · DAX |
 | **Regulatory compliance automation** | Python pipeline that generated 400 charts for CIMAH 1994 compliance reporting | Python |
 | **Graduate tracer dashboards** | Employability dashboards covering 6,000+ graduates a year for Ministry of Higher Education reporting | Power BI · Excel |
 
