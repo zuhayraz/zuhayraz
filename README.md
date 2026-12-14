@@ -1,26 +1,53 @@
 <h1 align="center">Hi 👋, I'm Zuhayr Arif</h1>
-<h3 align="center">A Data Science Student at Universiti Teknologi Malaysia</h3>
+<h3 align="center">Data & BI Analyst · I turn institutional data into dashboards that leaders actually use</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=zuhayraz&label=Profile%20views&color=0e75b6&style=flat" alt="zuhayraz" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=zuhayraz" alt="zuhayraz" /></a> </p>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/zuhayraz/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/zuhayraz/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:zuhayraz98@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<!--
-**zuhayraz/zuhayraz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🧭 About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📊 Currently at the Centre of Data Analytics, Universiti Teknologi Malaysia (UTM)
+- 🎓 MSc Data Science (UTM) · BEng Civil Engineering (UTM)
+- 🌏 Open to **Data Analyst / BI Analyst / Business Analyst** roles in Malaysia and Singapore
+- 🗣️ Works in English and Bahasa Melayu
+
+---
+
+### 🚀 Featured work
+
+| Project | What it is | Stack |
+|---|---|---|
+| **ASCENDInsight** *(institutional, not public)* | University-wide performance platform tracking 165 KPIs across 38 business units for senior leadership | Power BI · DAX |
+| **Regulatory compliance automation** | Python pipeline that generated 400 charts for CIMAH 1994 compliance reporting | Python |
+| **Graduate tracer dashboards** | Employability dashboards covering 6,000+ graduates a year for Ministry of Higher Education reporting | Power BI · Excel |
+
+---
+
+### 🛠️ Tools I use
+
+<p>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square" alt="DAX"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+</p>
+
+---
+
+### 📜 Certifications
+
+- **Microsoft Certified: Power BI Data Analyst Associate (PL-300)**, 2023
+- **CompTIA Data+**, 2026
+
+---
+
+### 📫 Get in touch
+
+Best way to reach me is by [email](mailto:zuhayraz98@gmail.com) or [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN/). Happy to talk about dashboards, KPI design, or data roles.
